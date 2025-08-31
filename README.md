@@ -1,6 +1,6 @@
 # Blazor WebAssembly: Building Your First App
 This is the repository for the LinkedIn Learning course Blazor WebAssembly: Building Your First App. The full course is available from [LinkedIn Learning][lil-course-url].
-
+erjon
 ![Blazor WebAssembly: Building Your First App][lil-thumbnail-url] 
 
 Blazor WebAssembly, from Microsoft, empowers you to start building web applications. In this quick course, David Grace helps you build a foundational understanding of Blazor, then takes you through building your first web application, as well as creating and effectively using Razor components. David goes over the history of Blazor, then explains Blazor hosting models, WebAssembly, and why you should use Blazor WebAssembly over other web frameworks. He covers how to create a Blazor WebAssembly application in Visual Studio and how a Blazor WebAssembly works. Next, David shows you how to create a Razor component and discusses code blocks, parameters, data binding, event handling, and more. Plus, David presents a basic web application challenge, so that you can showcase what you have learned.
